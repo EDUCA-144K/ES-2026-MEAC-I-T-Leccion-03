@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lección 3 (2026 1T) – Vida y muerte | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f7f9; padding:20px; position:relative }
+    h1 { text-align:center; color:#2c3e50 }
+    .versiculo { background:#fff; border-left:5px solid #34495e; padding:15px; margin-bottom:20px; font-style:italic }
+    .boton, .sub-boton, .volver {
+      display:flex; align-items:center; gap:10px; width:100%; padding:15px; margin:10px 0; font-size:16px;
+      background:#3498db; color:#fff; border:none; border-radius:8px; cursor:pointer; text-align:left
+    }
+    .sub-boton{ background:#27ae60 }
+    .volver{ background:#7f8c8d }
+    .boton:hover, .sub-boton:hover, .volver:hover{ opacity:.9 }
+    .contenido, .sub-contenido{
+      display:none; padding:15px; background:#fff; border:2px solid #2980b9;
+      border-radius:8px; margin-bottom:20px
+    }
+    .color-dot{ width:14px; height:14px; border-radius:50%; display:inline-block }
+    .dot-yellow{ background:yellow }
+    .dot-blue{ background:navy }
+    .dot-green{ background:green }
+    .dot-red{ background:red }
+    ul{ margin-top:10px }
+    .marca{ position:fixed; bottom:10px; right:20px; color:#888; font-weight:bold }
+    .ejemplo{ color:#555; font-style:italic; margin-top:8px }
+    .desarrollo{ margin-top:6px; color:#333; font-size:14px }
+    .nota{ font-size:13px; color:#555; margin-top:8px }
+  </style>
+</head>
+<body>
+  <h1>Lección 3: Vida y muerte – Guía Interactiva MEAC</h1>
+
+  <!-- Versículo de memoria (completo) -->
+  <div class="versiculo">
+    “Para mí el vivir es Cristo, y el morir es ganancia”.<br/>
+    <strong>Filipenses 1:21</strong>
+  </div>
+
+  <!-- Inicio / Botones MEAC -->
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')">
+      <span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón
+    </button>
+    <button class="boton" onclick="mostrarSeccion('explora')">
+      <span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra
+    </button>
+    <button class="boton" onclick="mostrarSeccion('aplica')">
+      <span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios
+    </button>
+    <button class="boton" onclick="mostrarSeccion('crea')">
+      <span class="color-dot dot-red"></span> CREA – Comparte y testifica
+    </button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> Cuando piensas en “vida y muerte”, ¿qué te da más temor: sufrir por Cristo o desperdiciar tu vida lejos de Él?</p>
+    <p class="ejemplo">Ejemplo 1: “A veces me asusta el sufrimiento, pero me asusta más vivir sin propósito en Cristo.”</p>
+    <p class="ejemplo">Ejemplo 2: “Temo a la muerte, pero me consuela saber que es un ‘sueño’ hasta la resurrección.”</p>
+  </div>
+
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Dinámica:</strong> El maestro invita a que, en ronda, cada persona complete en voz alta la frase: <em>“Para mí, hoy, vivir es…”</em>. Al terminar, el maestro repite el versículo: “Para mí el vivir es Cristo, y el morir es ganancia”.</p>
+    <p class="ejemplo">Ejemplo 1: “Para mí, vivir es servir a mi familia y reflejar a Cristo en casa.”</p>
+    <p class="ejemplo">Ejemplo 2: “Para mí, vivir es usar mis dones para que otros conozcan a Jesús.”</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Filipenses 1:19–20<br/>
+      <span class="desarrollo">
+        Pablo espera ser librado, pero lo central para él es que “Cristo será magnificado”
+        en su cuerpo, ya sea por vida o por muerte; su preocupación principal no es su comodidad, sino la gloria de Cristo.
+      </span><br/>
+      Filipenses 1:21–24<br/>
+      <span class="desarrollo">
+        “Vivir es Cristo y morir es ganancia”: Pablo ve la vida como oportunidad de servicio
+        y la muerte como descanso en la esperanza de la resurrección y el testimonio máximo de fe.
+      </span><br/>
+      Filipenses 1:27–30<br/>
+      <span class="desarrollo">
+        La iglesia es llamada a mantenerse firme “en un mismo espíritu”, combatiendo unánimes por la fe del evangelio,
+        sin temor a la oposición, porque sufrir por Cristo también es un privilegio.
+      </span><br/>
+      2 Corintios 10:3–6<br/>
+      <span class="desarrollo">
+        La guerra que libramos es espiritual; las armas no son carnales, sino poderosas en Dios
+        para destruir argumentos y pensamientos que se oponen al conocimiento de Cristo.
+      </span><br/>
+      Juan 17:17–21<br/>
+      <span class="desarrollo">
+        Jesús ora para que seamos santificados en la verdad y seamos uno; la unidad basada en la Palabra
+        es un poderoso testimonio al mundo de que Cristo fue enviado por el Padre.
+      </span><br/>
+      Miqueas 6:8<br/>
+      <span class="desarrollo">
+        Dios pide al creyente hacer justicia, amar la misericordia y andar humildemente con Él:
+        un estilo de vida que honra a Cristo tanto en la vida como ante la muerte.
+      </span><br/>
+      Hechos 14:22<br/>
+      <span class="desarrollo">
+        Pablo y Bernabé animan a los discípulos diciendo que “es necesario que a través de muchas tribulaciones
+        entremos en el reino de Dios”; el sufrimiento forma parte del camino cristiano.
+      </span><br/>
+      Hebreos 2:14–15<br/>
+      <span class="desarrollo">
+        Cristo destruye por su muerte al que tenía el dominio de la muerte y libra a los que,
+        por temor a la muerte, estaban sujetos a servidumbre toda la vida.
+      </span>
+    </p>
+    <p class="nota">
+      Sugerencia: lean estos textos en voz alta (1–2 versículos por persona). Pidan que cada uno
+      diga una palabra clave que resuma lo que aprendió sobre “vida”, “muerte” y “unidad”.
+    </p>
+  </div>
+
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>
+        En Filipenses 1:19–20, Pablo quiere que Cristo sea “magnificado” en su cuerpo. ¿Cómo puede Dios ser engrandecido tanto en nuestra vida como, si fuera necesario, en nuestra muerte?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “Cuando reacciono con fe y paz en medio de la prueba, otros ven a Cristo en mí.”</p>
+      <p class="ejemplo">Ejemplo 2: “Una muerte fiel en Cristo impacta más que mil discursos sin testimonio.”</p>
+
+      <li>
+        ¿Qué significa, en la práctica, decir con Pablo: “Para mí el vivir es Cristo y el morir es ganancia” (Fil. 1:21)?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “Que toda mi agenda, metas y decisiones giran alrededor de Jesús.”</p>
+      <p class="ejemplo">Ejemplo 2: “Que la muerte deja de ser amenaza definitiva y se convierte en descanso hasta ver a Cristo.”</p>
+
+      <li>
+        Según 2 Corintios 10:3–6, ¿en qué consiste la “guerra espiritual” y qué armas NO debe usar el cristiano?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “No usamos manipulación, presión o vergüenza, sino la verdad y el amor.”</p>
+      <p class="ejemplo">Ejemplo 2: “Nuestra arma principal es la Palabra de Dios aplicada con mansedumbre y firmeza.”</p>
+
+      <li>
+        Filipenses 1:27–30 y Juan 17:21 muestran que la unidad es clave para la misión. ¿Por qué la desunión debilita tanto nuestro testimonio sobre Cristo?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “Porque el mundo ve contradicción entre el mensaje de amor y nuestras divisiones.”</p>
+      <p class="ejemplo">Ejemplo 2: “Porque las energías se gastan en conflictos internos en vez de en evangelizar.”</p>
+
+      <li>
+        Hechos 14:22 enseña que “es necesario” pasar por tribulaciones. ¿Qué diferencia hay entre sufrir como víctima del mundo y sufrir por causa de Cristo?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “Cuando sufro por Cristo, mi dolor tiene sentido y propósito eterno.”</p>
+      <p class="ejemplo">Ejemplo 2: “El sufrimiento en Cristo me transforma y fortalece la fe de otros.”</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> Piensa en una situación de sufrimiento, prueba o miedo a la muerte que hayas vivido o estés viviendo. ¿Cómo cambiaría tu actitud si la miraras desde la frase: “vivir es Cristo, morir es ganancia”?</p>
+    <p class="ejemplo">Ejemplo 1: “En vez de preguntarme ‘¿por qué a mí?’, preguntaría ‘Señor, ¿cómo puedes glorificarte en esto?’”.</p>
+    <p class="ejemplo">Ejemplo 2: “Vería mis limitaciones como oportunidad para depender más del poder de Dios.”</p>
+  </div>
+
+  <div id="aplica2" class="sub-contenido">
+    <p>
+      <strong>Oración guiada:</strong><br/>
+      1) Cada persona menciona en una frase un miedo que entrega a Cristo (en silencio o en voz baja).<br/>
+      2) Luego, cada uno expresa en voz alta una breve oración pidiendo valor y unidad para la iglesia.<br/>
+      3) El maestro cierra reafirmando la esperanza de la resurrección y la victoria sobre la muerte.
+    </p>
+    <p class="ejemplo">Ejemplo 1: “Señor, entrego mi miedo al futuro y confío en tu victoria sobre la muerte.”</p>
+    <p class="ejemplo">Ejemplo 2: “Ayúdanos a estar unidos para que otros vean tu amor en medio de nuestras pruebas.”</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="crea1" class="sub-contenido">
+    <p>
+      <strong>Desafío:</strong> Durante esta semana, repite cada día Filipenses 1:21 y busca una acción concreta
+      que diga: “vivir es Cristo” (servicio, perdón, testimonio, ayuda práctica a alguien que sufre).
+    </p>
+    <p class="ejemplo">Ejemplo 1: “Visité o llamé a alguien enfermo para animarlo con un texto bíblico.”</p>
+    <p class="ejemplo">Ejemplo 2: “Perdoné una ofensa antigua como respuesta al amor de Cristo en la Cruz.”</p>
+  </div>
+
+  <div id="crea2" class="sub-contenido">
+    <p>
+      <strong>Actividad:</strong><br/>
+      El maestro pide que todos, juntos, construyan una frase de compromiso basada en Filipenses 1:21,
+      por ejemplo: “Como clase, queremos que Cristo sea magnificado en nuestra vida y, si es necesario, en nuestra muerte”.
+      Luego todos repiten la frase y el versículo de memoria.
+    </p>
+    <p class="ejemplo">Ejemplo 1: “Jesús, queremos vivir y morir de tal manera que otros te conozcan.”</p>
+    <p class="ejemplo">Ejemplo 2: “Señor, toma nuestra vida y nuestro temor a la muerte, y úsanos para tu gloria.”</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='none';
+      document.getElementById(id).style.display='block';
+    }
+    function mostrarDetalle(id){
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display='none');
+      document.getElementById(id).style.display='block';
+    }
+    function volverInicio(){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='block';
+    }
+    function ocultarTodo(){
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display='none');
+    }
+  </script>
+</body>
+</html>
